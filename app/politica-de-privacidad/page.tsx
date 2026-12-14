@@ -257,6 +257,7 @@ const policySections: LegalSection[] = [
       "Datos de identificación: nombre completo, tipo y número de documento de identidad.",
       "Datos de contacto: correo electrónico, número de teléfono o celular y dirección de correspondencia física o digital.",
       "Datos del caso: descripción de la situación, entidades o terceros involucrados y documentos de soporte que decidas cargar.",
+      "Notas de voz: si respondes por WhatsApp con un audio en lugar de escribir, el audio que envías y el texto transcrito a partir de él.",
       "Datos sensibles: en casos como salud o información de menores, LidIA solo tratará estos datos con tu consentimiento explícito para la formulación del documento.",
     ],
   },
@@ -285,7 +286,20 @@ const policySections: LegalSection[] = [
     ],
   },
   {
-    title: "6. Cookies y tecnologías de seguimiento",
+    title: "6. Notas de voz e inteligencia artificial",
+    content: [
+      "Para redactar el texto de tus documentos (por ejemplo, el relato de los hechos o las peticiones) y para transcribir las notas de voz que envíes por WhatsApp, LidIA utiliza servicios de inteligencia artificial de terceros: Google (Gemini) para la transcripción y la redacción y, como respaldo de la redacción cuando ese servicio no responde, OpenRouter. Estos proveedores pueden procesar la información en servidores ubicados fuera de Colombia.",
+    ],
+    items: [
+      "Cuando envías una nota de voz, el audio se descarga desde WhatsApp y se envía al proveedor de inteligencia artificial únicamente para convertirlo en texto.",
+      "Antes de usarla, te mostramos la transcripción para que confirmes que es correcta o vuelvas a relatar. Solo el texto que confirmas se utiliza para continuar con tu documento.",
+      "LidIA no utiliza tu voz para identificarte ni para crear perfiles biométricos, y no conserva el audio como parte de la información de tu caso.",
+      "Si prefieres que tu información no pase por una nota de voz, puedes escribir tus respuestas en lugar de enviar audios.",
+    ],
+    note: "Los proveedores de inteligencia artificial tratan la información solo para prestar el servicio solicitado por LidIA, conforme a sus condiciones contractuales y políticas de privacidad.",
+  },
+  {
+    title: "7. Cookies y tecnologías de seguimiento",
     content: [
       "Nuestro sitio web utiliza cookies y tecnologías similares, propias y de terceros, para medir su funcionamiento y el alcance de nuestras campañas:",
     ],
@@ -297,7 +311,7 @@ const policySections: LegalSection[] = [
     note: "Meta trata esta información de acuerdo con su propia política de privacidad, disponible en facebook.com/privacy/policy. Puedes bloquear o eliminar las cookies desde la configuración de tu navegador y gestionar la publicidad que ves en Meta en la sección «Preferencias de anuncios» de tu cuenta de Facebook o Instagram.",
   },
   {
-    title: "7. Canales de atención para habeas data",
+    title: "8. Canales de atención para habeas data",
     content: [
       "Si deseas consultar, actualizar, rectificar o eliminar tus datos de los sistemas de LidIA, puedes enviar una solicitud escrita a nuestro Oficial de Protección de Datos a través de:",
     ],
@@ -467,9 +481,9 @@ export default function PrivacyPolicyPage() {
               Política de privacidad
             </h2>
             <p className="mt-5 max-w-4xl text-sm leading-7 text-foreground/72 md:text-[15px]">
-              En LidIA tratamos los datos personales exclusivamente para el diligenciamiento automatizado de documentos y la gestión asociada a ese servicio, salvo los datos de navegación del sitio web descritos en la sección 6. Esta política explica el alcance del tratamiento y los derechos del titular conforme a la Ley 1581 de 2012 en Colombia.
+              En LidIA tratamos los datos personales exclusivamente para el diligenciamiento automatizado de documentos y la gestión asociada a ese servicio, salvo los datos de navegación del sitio web descritos en la sección 7. Esta política explica el alcance del tratamiento y los derechos del titular conforme a la Ley 1581 de 2012 en Colombia.
             </p>
-            <p className="mt-4 text-sm text-foreground/55">Última actualización: 26 de noviembre de 2026</p>
+            <p className="mt-4 text-sm text-foreground/55">Última actualización: 14 de diciembre de 2026</p>
           </header>
 
           <LegalSections sections={policySections} />
@@ -479,7 +493,7 @@ export default function PrivacyPolicyPage() {
               Para interactuar con LidIA, la interfaz debe incluir una autorización previa, expresa e informada para el tratamiento de datos personales conforme a esta política de privacidad.
             </p>
             <p className="mt-5 max-w-3xl border-l-2 border-brand-lavanda/55 pl-4 text-sm leading-7 text-foreground/82">
-              Autorizo de manera previa, expresa e informada a LidIA para el tratamiento de mis datos personales de acuerdo con su Política de Privacidad. Entiendo que mis datos se usarán exclusivamente para la generación de mis documentos legales y el seguimiento de mis trámites, cuando aplique, salvo los datos de navegación del sitio web descritos en la sección 6.
+              Autorizo de manera previa, expresa e informada a LidIA para el tratamiento de mis datos personales de acuerdo con su Política de Privacidad. Entiendo que mis datos se usarán exclusivamente para la generación de mis documentos legales y el seguimiento de mis trámites, cuando aplique, salvo los datos de navegación del sitio web descritos en la sección 7.
             </p>
           </div>
             </section>
